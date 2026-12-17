@@ -1301,13 +1301,6 @@
         </svg>
         <span class="btn-label-hide-sm">Petals</span>
       </button>
-      <button class="pill-btn" id="btn-edit" type="button" title="Customize your letter">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 20h9" />
-          <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
-        </svg>
-        <span>Edit Letter</span>
-      </button>
     </div>
   </header>
 
@@ -1329,7 +1322,7 @@
 
         <!-- Peeking letter inside -->
         <div class="letter-peek" aria-hidden="true">
-          <div class="letter-peek-title" id="peek-greeting">My Dearest Love,</div>
+          <div class="letter-peek-title" id="peek-greeting">heylo vaishhnaaviii</div>
           <div class="letter-peek-line"></div>
           <div class="letter-peek-line"></div>
           <div class="letter-peek-line short"></div>
@@ -1410,67 +1403,12 @@
         <div class="letter-signature" id="letter-signature"></div>
       </div>
 
-      <div class="letter-actions">
-        <button class="letter-btn" id="btn-edit-from-letter" type="button">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 20h9" />
-            <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
-          </svg>
-          Write Your Message
-        </button>
+      <div class="letter-actions" style="justify-content: center;">
         <button class="letter-btn primary" id="btn-close-letter" type="button">
           Fold &amp; Close
         </button>
       </div>
     </article>
-  </div>
-
-  <!-- Customize Letter Modal -->
-  <div class="modal-overlay" id="edit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h3 class="modal-title" id="modal-title">Personalize Your Letter</h3>
-        <button class="icon-close" id="btn-close-modal" type="button" aria-label="Close editor">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M18 6L6 18M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <div class="field-group">
-        <label for="input-hero-name">Title Accent Name</label>
-        <input id="input-hero-name" type="text" placeholder="e.g., jaaanuu / My Love" />
-      </div>
-
-      <div class="field-group">
-        <label for="input-greeting">Greeting</label>
-        <input id="input-greeting" type="text" placeholder="My Dearest Love," />
-      </div>
-
-      <div class="field-group">
-        <label for="input-body">Your Apology Paragraph(s)</label>
-        <textarea id="input-body" placeholder="Write what you want to say from the heart... Press Enter twice for a new paragraph."></textarea>
-      </div>
-
-      <div class="field-row">
-        <div class="field-group">
-          <label for="input-closing">Closing Line</label>
-          <input id="input-closing" type="text" placeholder="Forever yours," />
-        </div>
-        <div class="field-group">
-          <label for="input-signature">Your Name</label>
-          <input id="input-signature" type="text" placeholder="With all my love" />
-        </div>
-      </div>
-
-      <div class="modal-footer">
-        <button class="letter-btn" id="btn-reset-letter" type="button">Reset Default</button>
-        <div style="display:flex; gap:8px;">
-          <button class="letter-btn" id="btn-cancel-edit" type="button">Cancel</button>
-          <button class="letter-btn primary" id="btn-save-letter" type="button">Save Letter</button>
-        </div>
-      </div>
-    </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1480,10 +1418,10 @@
 
     const DEFAULT_LETTER = {
       heroName: 'jaaanuu',
-      greeting: 'My Dearest,',
-      body: `I'm truly sorry for hurting you. I don't want to make excuses — you deserve honesty, patience, and to always feel heard and cared for by me.\n\nReplace this with your own words whenever you're ready by clicking "Write Your Message" below (or "Edit Letter" at the top right), or send me your exact paragraph and I'll place it right inside this letter for you.`,
-      closing: 'Whenever you are ready,',
-      signature: 'Sincerely yours'
+      greeting: 'heylo vaishhnaaviii',
+      body: "3 din see baat nahi hui hai, kyu naraz hai hum dono ek dusre se itna ki message hi nahi kar pa rahe.....see yaar im sorry maybe mai choti choti chizo par gussa hojata hu but tujhe bhi pata hai i cant stay itna zyada naraz terese like fr baby i care alot about you, meri narazgi ka ye matlab nahi hai ki i've started hating you aur ki ab toh isko baat karne ka bhi mann nahi karta merese....i just care and overthink alot about you and ik ki ye aaadat achi nahi hai but mai bhi apne emotions sahi se express nahi karpata hu kabhi kabhi 💔 kya karu yaar bachpan ki aadat hai....but seriously i've never hated you ki terese door rehna hi pasand karne lagu...i really love you so much jaanu.\n\ndono mai itna ego hai ki koi message karke baat bhi nahi kar pa raha hai...its just like soulmates for a reason like ig wtf 😭😭 but seriously itni koi badi chiz bhi hui hi nahi ki hum dono ek dusre ki taraf aisa act kar rahe hai itna zyadaa......i know ki message toh karna hi hai kisiko (can't stay without you) and maybe you are less emotionally stable than me and shayad first point mai toh mai hi pehle naraz hua tha isliye mai agar message kardu to shayad tu bhi baat karke sab pyaar se wapis jesa karde hum dono (and i really just want that nothing else much from youu)\n\nis this smth like \"ego won both lost\" haina maybe 😭 maine socha ki tu kal message karke baat karlegi sab theek hojaega but tune kara nahi toh mai aur naraz hogya.....na tu smajh payi ki isko kya hua hai aur na hi mai samajh paya ki ye kyu naraz hori hai dono hi ek dusre ka wait krte rahe igg we both know ki its not even that big ki ham aisa kare but wahi na ki himmat hi nahi hui ki mesage karke baat karlu......koshish to thi but kuch na kuch faltu si chiz par narazgi ajati thi.....\n\nand tu to ghumne bhi gayi thi fir aakar exam ka bhi padhna to plus aur busy hogi sooo yeah but its so sweeet of you ki tune wo keychain bhejkar mere baare mai socha and ilove that part of you baby me ye sab tab bhi bolna chahta tha but wahi na himmat si nahi hui socha ki tu bolegi fir ache se sab sort hojaega shaam ko when i called same chiz na tune kuch bola na mai bol paya bas wait hi karta reh gayaa and see what that brought us to... 💔💔\n\ntune mereko story se bhi hide kardiya to wo usne aur naraz kardiya like story to nahi karni chahiye thi hide aisa mat kara kar yaar chahe jitni ladai hojae we should not hide aise.....na tu kare na mai karu, its a bad thing but jo bhi hai ab chodh dete hai and please wapis aja mere pass bro i cant describe words mai ki how much i care and love you yaar you are sahi mai my jaanu these 3 days tu to chal fir bhi bahar thi kuch ghanto ke liye but mai to fir bhi gharpe hi tere message ke itnezar mai mar raha tha 😭😞 ILOVEYOUU ITNA ZYADA AND IM ATTACHED\n\nitni faltu si ladai ko chodh hi dete hai and lets keep this ek dusre ko mesage na karne wali chiz aside and bass pyaar se rehte haina even if we fight chota mota thats nothing thats even normal but end mai pyaar se rehna hi to sabkuch hai iloveyou so much and i hope you love me tooo i'll give you chocolate also pinky promise 😋😋\n\nbasss ab bahut gussi hogyi ek dusre se , iloveyou youloveme you are the cutest more than seema ilove everything about you even your cute gussa and yes you are my jaanu always 🥰🥰",
+      closing: 'bas abb bahut gussa rehliye vapis pehle jese pyaar se jaise the vese hojate hai and staywithhmeee babyyy',
+      signature: 'seema (saaim)'
     };
 
     const LITTLE_THINGS = [
@@ -1493,28 +1431,7 @@
     ];
 
     function loadLetter() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('sorry_letter_custom_v2') || localStorage.getItem('romantic_letter_custom_v1');
-        if (!raw) return { ...DEFAULT_LETTER };
-        const parsed = JSON.parse(raw);
-        return {
-          heroName: typeof parsed.heroName === 'string' && parsed.heroName.trim() ? parsed.heroName : DEFAULT_LETTER.heroName,
-          greeting: typeof parsed.greeting === 'string' && parsed.greeting.trim() ? parsed.greeting : DEFAULT_LETTER.greeting,
-          body: typeof parsed.body === 'string' && parsed.body.trim() ? parsed.body : DEFAULT_LETTER.body,
-          closing: typeof parsed.closing === 'string' ? parsed.closing : DEFAULT_LETTER.closing,
-          signature: typeof parsed.signature === 'string' ? parsed.signature : DEFAULT_LETTER.signature
-        };
-      } catch (e) {
-        return { ...DEFAULT_LETTER };
-      }
-    }
-
-    function saveLetter(data) {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-      } catch (e) {
-        // Ignore storage errors in restricted environments
-      }
+      return { ...DEFAULT_LETTER };
     }
 
     let currentLetter = loadLetter();
@@ -1532,23 +1449,11 @@
     const tapHintEl = document.getElementById('tap-hint');
     const letterOverlay = document.getElementById('letter-overlay');
     const closeLetterBtn = document.getElementById('btn-close-letter');
-    const editFromLetterBtn = document.getElementById('btn-edit-from-letter');
-    const editBtn = document.getElementById('btn-edit');
-    const editModal = document.getElementById('edit-modal');
-    const closeModalBtn = document.getElementById('btn-close-modal');
-    const cancelEditBtn = document.getElementById('btn-cancel-edit');
-    const saveLetterBtn = document.getElementById('btn-save-letter');
-    const resetLetterBtn = document.getElementById('btn-reset-letter');
     const showerBtn = document.getElementById('btn-shower');
     const budsRow = document.getElementById('buds-row');
     const reasonDisplay = document.getElementById('reason-display');
     const toastEl = document.getElementById('toast');
 
-    const inputHeroName = document.getElementById('input-hero-name');
-    const inputGreeting = document.getElementById('input-greeting');
-    const inputBody = document.getElementById('input-body');
-    const inputClosing = document.getElementById('input-closing');
-    const inputSignature = document.getElementById('input-signature');
 
     let toastTimer = null;
     function showToast(msg) {
@@ -1622,66 +1527,10 @@
       if (e.target === letterOverlay) closeLetter();
     });
 
-    // Edit Letter Modal
-    function openEditModal() {
-      inputHeroName.value = currentLetter.heroName;
-      inputGreeting.value = currentLetter.greeting;
-      inputBody.value = currentLetter.body;
-      inputClosing.value = currentLetter.closing;
-      inputSignature.value = currentLetter.signature;
-      editModal.classList.add('open');
-    }
-
-    function closeEditModal() {
-      editModal.classList.remove('open');
-    }
-
-    editBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      openEditModal();
-    });
-    editFromLetterBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      openEditModal();
-    });
-    closeModalBtn.addEventListener('click', closeEditModal);
-    cancelEditBtn.addEventListener('click', closeEditModal);
-    editModal.addEventListener('click', (e) => {
-      if (e.target === editModal) closeEditModal();
-    });
-
-    saveLetterBtn.addEventListener('click', () => {
-      currentLetter = {
-        heroName: inputHeroName.value.trim() || DEFAULT_LETTER.heroName,
-        greeting: inputGreeting.value.trim() || DEFAULT_LETTER.greeting,
-        body: inputBody.value.trim() || DEFAULT_LETTER.body,
-        closing: inputClosing.value.trim() || DEFAULT_LETTER.closing,
-        signature: inputSignature.value.trim() || DEFAULT_LETTER.signature
-      };
-      saveLetter(currentLetter);
-      renderLetter();
-      closeEditModal();
-      spawnBurst(window.innerWidth / 2, window.innerHeight * 0.4, 24);
-      showToast('Your letter has been saved');
-    });
-
-    resetLetterBtn.addEventListener('click', () => {
-      currentLetter = { ...DEFAULT_LETTER };
-      saveLetter(currentLetter);
-      inputHeroName.value = currentLetter.heroName;
-      inputGreeting.value = currentLetter.greeting;
-      inputBody.value = currentLetter.body;
-      inputClosing.value = currentLetter.closing;
-      inputSignature.value = currentLetter.signature;
-      renderLetter();
-      showToast('Reset to starter letter');
-    });
-
     // Escape key closes overlays
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        if (editModal.classList.contains('open')) closeEditModal();
-        else if (isOpen) closeLetter();
+        if (isOpen) closeLetter();
       }
     });
 
@@ -1795,8 +1644,7 @@
 
     // Tap anywhere on the background for a romantic petal burst
     document.addEventListener('click', (e) => {
-      if (editModal.classList.contains('open')) return;
-      if (e.target.closest('button, .envelope-scene, .letter-paper, .modal-card')) return;
+      if (e.target.closest('button, .envelope-scene, .letter-paper')) return;
       spawnBurst(e.clientX, e.clientY, 12);
     });
 
